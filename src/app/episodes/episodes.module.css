@@ -1,0 +1,75 @@
+.episodeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+  margin-bottom: 4rem;
+}
+
+.episodeCard {
+  border: 1px solid var(--color-border);
+  padding: 1.5rem;
+  border-radius: 8px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.episodeCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.episodeCard h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.episodeCard h3 a {
+  color: var(--color-text);
+}
+
+.episodeCard h3 a:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+.episodeCard h3 a:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.episodeMeta {
+  font-size: 0.875rem;
+  color: var(--color-secondary);
+  margin: 0.5rem 0 1rem 0;
+}
+
+.episodeDescription {
+  flex: 1;
+  margin-bottom: 1rem;
+  color: var(--color-text);
+}
+
+.readMore {
+  color: var(--color-accent);
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.readMore:hover {
+  color: #0052a3;
+  text-decoration: underline;
+}
+
+.readMore:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  .episodeGrid {
+    grid-template-columns: 1fr;
+  }
+}

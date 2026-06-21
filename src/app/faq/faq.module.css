@@ -1,0 +1,25 @@
+.faqContainer {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faqItem {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background-color: var(--color-light);
+}
+
+.faqQuestion {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  color: var(--color-primary);
+  font-size: 1.1rem;
+}
+
+.faqAnswer {
+  margin: 0;
+  color: var(--color-text);
+  line-height: 1.7;
+}
